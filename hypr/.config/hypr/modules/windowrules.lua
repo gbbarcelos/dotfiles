@@ -27,3 +27,7 @@ local layers = {
 for _, l in ipairs(layers) do
     hl.layer_rule({ match = { namespace = l[1] }, blur = true, ignore_alpha = l[2] })
 end
+
+-- hyprpolkitagent
+hl.window_rule({ match = { class = "hyprpolkitagent" }, float = true, center = true, pin = true, stay_focused = true, dim_around = true })
+hl.window_rule({ match = { class = "hyprpolkitagent" }, opacity = "0.92 override 0.92 override" })
