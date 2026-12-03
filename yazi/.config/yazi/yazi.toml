@@ -23,7 +23,8 @@ sixel_fraction = 15
 
 [opener]
 edit = [
-    { run = 'code %s', desc = "code", block = true, for = "unix" },
+    { run = 'nvim %s', desc = "nvim", block = true, for = "unix" },
+    { run = 'code %s', desc = "code", orphan = true, for = "unix" },
 ]
 open = [
     { run = 'xdg-open %s1', desc = "Open", for = "linux" },
@@ -47,6 +48,7 @@ pdff = [
 rules = [
     { url = "*/", use = ["edit", "open", "reveal"] },
     { mime = "text/*", use = ["edit", "reveal"] },
+    { mime = "{application/json,application/*javascript,application/x-sh*,application/x-shellscript,application/toml,application/x-yaml,application/xml,application/sql,application/x-php,application/x-ruby,application/x-perl,application/x-lua,application/x-python*,application/x-empty,inode/empty,inode/x-empty}", use = ["edit", "reveal"] },
     { mime = "image/*", use = ["open", "reveal"] },
     { mime = "{audio,video}/*", use = ["play", "reveal"] },
     { mime = "application/{zip,rar,7z*,tar,gzip,xz,zstd,bzip*,lzma,compress,archive,cpio,arj,xar,ms-cab*}", use = ["extract", "reveal"] },

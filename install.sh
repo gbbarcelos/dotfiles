@@ -12,7 +12,7 @@ sudo pacman -S --needed --noconfirm \
   ttf-jetbrains-mono-nerd ttf-cascadia-code-nerd ttf-cascadia-mono-nerd ttf-nerd-fonts-symbols \
   pavucontrol wiremix blueman network-manager-applet imagemagick \
   grim slurp wf-recorder hyprsunset
-yay -S --needed --noconfirm wayfreeze wlogout orbit-wifi
+yay -S --needed --noconfirm wayfreeze wlogout orbit-wifi xdg-desktop-portal-termfilechooser
 
 cd "$DOTFILES_DIR"
 stow -t "$HOME" "${PACKAGES[@]}"
